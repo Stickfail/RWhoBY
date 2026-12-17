@@ -15,6 +15,7 @@ var targetCharacter = ""
 
 var characterList = [
     "yang", "ruby", "weiss", "blake",
+    "phyrra", "ren", "nora", "jaune"
     
 ]
 var asdcharacterList = [ //just holding it for now so i don't have to retype it later. shit breaks if you have an empty character lol.

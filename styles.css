@@ -46,4 +46,29 @@ body {
 
 .center {
     text-align: center;
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+h1{
+    margin:0px;
+    margin-bottom:auto;
+}
+
+#cropshit{
+    display:block;
+    width:200px;
+    height:200px;
+    overflow:hidden;
+    position:relative;
+
+    border: 4px solid white;
+}
+
+#gameImage{
+    position:absolute;
+    top:100px;
+    left:0px;
+    height:auto;
 }

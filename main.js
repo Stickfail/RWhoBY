@@ -17,7 +17,7 @@ var characterList = [
     "yang", "ruby", "weiss", "blake",
     
 ]
-var asdcharacterList = [
+var asdcharacterList = [ //just holding it for now so i don't have to retype it later. shit breaks if you have an empty character lol.
     "yang", "ruby", "weiss", "blake",
     "phyrra", "ren", "nora", "jaune"
 ]
